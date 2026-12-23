@@ -1,3 +1,5 @@
+> **تنبيه:** الفرع الثابت المعتمد هو `r-00-5313`. انتقل إليه أولاً (راجع `BRANCH_REDIRECT.md`).
+
 # LocalSend
 
 [![CI status][ci-badge]][ci-workflow]
